@@ -1,2 +1,62 @@
-# generated-site-022544-lui
-AI-generated website: Create a professional business website for a startup for nocode consulting...
+# 68a74d7b2b9976812805a450
+
+This Next.js website was generated using AI-powered template selection and enhancement.
+
+## Generation Method
+
+- **Template System**: Pre-built templates from database
+- **AI Enhancement**: Content customized by AI with page-specific context
+- **Structure**: Clean layout-based architecture
+- **Unique Components**: Each page gets unique component instances (no deduplication)
+
+## Pages
+
+- **Homepage** (/homepage): 5 components
+- **About** (/about): 5 components
+- **Services** (/services): 5 components
+- **Portfolio** (/portfolio): 3 components
+- **Contact** (/contact): 3 components
+- **Blog** (/blog): 3 components
+
+## Layout Components
+
+- Header: 1 components
+- Footer: 1 components
+
+## Statistics
+
+- **Total Pages**: 6
+- **Total Components**: 26 (unique instances)
+- **Generated**: 2025-08-21T16:50:11.074Z
+- **Method**: Template-based generation with unique page components
+
+## Component Architecture
+
+Each page header gets a unique component file to ensure page-specific content:
+- Home page: `PageHeaderHome.tsx`
+- About page: `PageHeaderAbout.tsx`
+- Services page: `PageHeaderServices.tsx`
+
+This prevents content duplication and ensures each page has relevant messaging.
+
+## Getting Started
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Run development server:
+```bash
+npm run dev
+```
+
+3. Open [http://localhost:3000](http://localhost:3000)
+
+## Customization
+
+All components are in `src/components/` and can be edited directly.
+Each component file is unique to prevent cross-page content conflicts.
+
+---
+Generated with AI Template-Based Website Builder (Fixed Deduplication Issue)
